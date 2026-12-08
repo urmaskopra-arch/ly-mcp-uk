@@ -1,0 +1,15 @@
+{
+  "client_id": "https://urmaskopra-arch.github.io/ly-mcp-uk/lightyear-client.json",
+  "client_name": "BOT Lightyear MCP Client",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
